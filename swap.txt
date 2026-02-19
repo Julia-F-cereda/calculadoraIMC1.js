@@ -1,0 +1,17 @@
+O projeto consiste em criar uma calculadora de IMC. para isso sera necessario alguns pontos importantes
+-inputs para recber o peso e a altura(podendo ser numeros quebraod)
+-conferir se o input é um numeros
+-fazer a conta
+-if para verificar qual posição o resultado se encontra
+-fazer as mensagens de erro 
+-semantica no codigo
+-deixam duas casas dps da .
+
+const pesoo = parseFloat(peso.value);
+    const alturaa = parseFloat(altura.value);
+
+    if (isNaN (pesoo) || isNaN (alturaa)) {
+
+    } else{
+
+    }
